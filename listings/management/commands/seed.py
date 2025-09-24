@@ -63,7 +63,7 @@ class Command(BaseCommand):
         for item in SAMPLE_DATA:
             obj, was_created = Product.objects.get_or_create(
                 title=item["title"],
-                defaults={{**item, "posted_at": timezone.now()}}
+                defaults={**item, "posted_at": timezone.now()}  # ✅ FIXED HERE
             )
             if was_created:
                 created += 1
