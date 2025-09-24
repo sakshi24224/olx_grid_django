@@ -1,0 +1,8 @@
+.product-card img.object-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.card-title {
+  min-height: 2.2em; /* keep heights even for 2 lines */
+}
